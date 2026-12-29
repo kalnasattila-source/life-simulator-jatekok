@@ -1,0 +1,16 @@
+SuperTuxKart – a Life Simulator gamertermében
+=============================================
+
+A SuperTuxKart szabad játék: Copyright (C) 2004-2025 SuperTuxKart-Team, https://supertuxkart.net
+A program licence: GNU General Public License 3 vagy újabb (teljes szövege: GPL-3.0.txt). Garancia nincs hozzá.
+
+A böngészős változatot ading2210 készítette. Ezt a fordítást változtatás nélkül használjuk innen: https://supertuxkart.pages.dev
+Forráskódja: https://github.com/ading2210/stk-code/tree/wasm   (az eredeti játéké: https://github.com/supertuxkart/stk-code)
+
+A pályák, figurák, képek és zenék különféle szabad licencűek (főleg CC BY-SA, CC BY, CC0, GPL). A szerzők és a licencek az
+adatcsomagban, az egyes pályák, figurák és zenék mappájában vannak (License.txt, licenses.txt), illetve a játékban: főmenü, "i" gomb.
+Az adatok forrása: https://sourceforge.net/p/supertuxkart/code/HEAD/tree/stk-assets/
+
+Amit mi tettünk hozzá: a betöltő oldal (index.html, ../nagyjatek.js) és az első indulás beállításai (magyar nyelv, W A S D is, internet
+nélkül, minden pálya elérhető). Ezek szabadon felhasználhatók ugyanezzel a licenccel (GPL 3 vagy újabb).
+A csomag darabjai: https://github.com/kalnasattila-source/life-simulator-jatekok

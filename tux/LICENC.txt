@@ -1,0 +1,14 @@
+SuperTux 0.6.3 – a Life Simulator gamertermében
+===============================================
+
+A SuperTux szabad játék: Copyright (C) 2003-2021 SuperTux Devel Team, https://www.supertux.org
+A program licence: GNU General Public License 3 vagy újabb (teljes szövege: GPL-3.0.txt). Garancia nincs hozzá.
+A pályák, képek és hangok licence: főleg CC BY-SA 4.0 és GPL; a szerzők listája a játékban: főmenü, "Készítők", valamint az
+adatcsomag AUTHORS, ACKNOWLEDGEMENTS.txt és credits.stxt fájljában.
+
+A böngészős változatot is a SuperTux csapata készítette. Ezt a fordítást változtatás nélkül használjuk innen:
+https://play.supertux.org/releases/0.6.3/      Forráskódja: https://github.com/SuperTux/supertux/tree/v0.6.3
+
+Amit mi tettünk hozzá: a betöltő oldal (index.html az eredeti indítóoldal alapján, ../nagyjatek.js). Ez szabadon felhasználható
+ugyanezzel a licenccel (GPL 3 vagy újabb).
+A csomag darabjai: https://github.com/kalnasattila-source/life-simulator-jatekok
